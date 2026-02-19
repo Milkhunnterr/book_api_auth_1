@@ -78,7 +78,7 @@ def update_book(book_id):
         return jsonify(book)
     else:
         return jsonify({"error": "Book not found"}), 404
-    
+    #1
 # Delete operation
 @app.route('/books/<int:book_id>', methods=['DELETE'])
 @require_api_key
